@@ -1,0 +1,49 @@
+[client]
+toolbarMode = "minimal"
+# Unexpected errors show a short message, never a traceback (the full error goes to the server log).
+showErrorDetails = "none"
+
+[server]
+headless = true
+runOnSave = false
+enableXsrfProtection = true
+# Roster sheets, timetables, exam calendars and backups stay well under this.
+maxUploadSize = 25
+
+[browser]
+gatherUsageStats = false
+
+[logger]
+level = "info"
+
+[theme]
+base = "light"
+primaryColor = "#1F4E8C"
+backgroundColor = "#F5F7FA"
+secondaryBackgroundColor = "#EDF1F6"
+textColor = "#14213D"
+linkColor = "#1F4E8C"
+borderColor = "#DCE3EC"
+dataframeBorderColor = "#E3E8EF"
+dataframeHeaderBackgroundColor = "#F3F6FA"
+showWidgetBorder = true
+showSidebarBorder = true
+baseRadius = "8px"
+buttonRadius = "8px"
+baseFontSize = 15
+font = "IBM Plex Sans:https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap, sans-serif"
+headingFont = "IBM Plex Sans:https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap, sans-serif"
+codeFont = "IBM Plex Mono:https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap, monospace"
+headingFontWeights = [700, 600, 600, 600, 600, 600]
+headingFontSizes = ["1.9rem", "1.55rem", "1.25rem", "1.05rem", "1rem", "0.95rem"]
+metricValueFontSize = "1.5rem"
+metricValueFontWeight = 600
+redColor = "#C0392B"
+orangeColor = "#B7701C"
+greenColor = "#2E7D4F"
+blueColor = "#1F4E8C"
+chartCategoricalColors = ["#1F4E8C", "#D08A1E", "#2E7D4F", "#C0392B", "#5B7083", "#7FA7D6"]
+
+[theme.sidebar]
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F3F6FA"
